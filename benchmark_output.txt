@@ -1,0 +1,7 @@
+n=  10 {'sort': 0.022, 'knapsack': 0.124, 'routing': 0.149} ms
+n=  25 {'sort': 0.037, 'knapsack': 0.751, 'routing': 0.132} ms
+n=  50 {'sort': 0.076, 'knapsack': 3.207, 'routing': 0.499} ms
+n= 100 {'sort': 0.164, 'knapsack': 14.256, 'routing': 3.455} ms
+n= 200 {'sort': 0.38, 'knapsack': 55.12, 'routing': 8.001} ms
+n= 400 {'sort': 0.846, 'knapsack': 236.32, 'routing': 35.351} ms
+Saved runtime_chart.png
